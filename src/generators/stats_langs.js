@@ -15,6 +15,24 @@ const excludedRepos = process.env.EXCLUDED_REPOS
   ? process.env.EXCLUDED_REPOS.split(",").map((r) => r.trim().toLowerCase())
   : [];
 
+// REPOS_SCOPE: "all" (default) — owned, organization and collaborator repos;
+//              "owner" — only repositories owned by the user.
+const REPO_AFFILIATIONS = {
+  all: ["OWNER", "ORGANIZATION_MEMBER", "COLLABORATOR"],
+  owner: ["OWNER"],
+};
+const reposScope = (process.env.REPOS_SCOPE || "all").trim().toLowerCase();
+const affiliations = REPO_AFFILIATIONS[reposScope];
+
+if (!affiliations) {
+  console.error(
+    `Error: invalid REPOS_SCOPE "${reposScope}". Use one of: ${Object.keys(
+      REPO_AFFILIATIONS
+    ).join(", ")}.`
+  );
+  process.exit(1);
+}
+
 if (!token) {
   console.error(
     "Error: ACCESS_TOKEN is not defined in the environment variables."
@@ -50,12 +68,12 @@ async function fetchFromGitHub(query, variables = {}) {
 
 async function fetchAllRepositories() {
   const query = `
-    query($login: String!, $after: String) {
+    query($login: String!, $after: String, $affiliations: [RepositoryAffiliation]) {
       user(login: $login) {
         repositories(
           first: 100
           after: $after
-          ownerAffiliations: [OWNER, ORGANIZATION_MEMBER, COLLABORATOR]
+          ownerAffiliations: $affiliations
         ) {
           pageInfo {
             hasNextPage
@@ -81,7 +99,11 @@ async function fetchAllRepositories() {
   const repos = [];
   let after = null;
   do {
-    const data = await fetchFromGitHub(query, { login: username, after });
+    const data = await fetchFromGitHub(query, {
+      login: username,
+      after,
+      affiliations,
+    });
     const page = data.user.repositories;
     repos.push(...page.nodes);
     after = page.pageInfo.hasNextPage ? page.pageInfo.endCursor : null;

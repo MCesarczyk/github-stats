@@ -120,6 +120,16 @@ Generate SVG cards with GitHub statistics (commits, stars, unique visitors, and 
    - In the **Value** field, enter a comma-separated list of repositories that you want to exclude from statistics, for example: `github_stats`.
    - Save the secret and re-run the [workflow](../../actions/workflows/update-stats.yml).
 
+3. **Choose which repositories count towards languages**
+   - Go to the **Settings** tab of your new repository.
+   - In the left menu, select **Secrets and variables** → **Actions** → **Variables** tab or use [this link](../../settings/variables/actions).
+   - Click **New repository variable**.
+   - In the **Name** field, enter: `REPOS_SCOPE`.
+   - In the **Value** field, enter one of:
+     - `all` (default) — your own repositories plus organization repositories and repositories you collaborate on.
+     - `owner` — only repositories owned by you.
+   - Save the variable and re-run the [workflow](../../actions/workflows/update-stats.yml).
+
 <br>
 
 ## Customizing SVG Styles
