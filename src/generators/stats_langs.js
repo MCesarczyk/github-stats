@@ -191,6 +191,7 @@ async function main() {
     console.log(`SVG file created: ${outputPath}`);
   } catch (error) {
     console.error("Error generating SVG:", error);
+    process.exitCode = 1;
   }
 }
 
