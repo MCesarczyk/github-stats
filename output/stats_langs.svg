@@ -177,17 +177,17 @@ div.ellipsis {
       <h2>Languages Used (By File Size)</h2>
       <div>
         <span class="progress">
-          <span class="progress-item" style="--final-width: 61.048582487632586%; --color: #3178c6; --delay: 0.85s;"></span>
-          <span class="progress-item" style="--final-width: 11.925901094724049%; --color: #DA5B0B; --delay: 1.05s;"></span>
-          <span class="progress-item" style="--final-width: 7.570880597662062%; --color: #f1e05a; --delay: 1.26s;"></span>
-          <span class="progress-item" style="--final-width: 4.850724287742992%; --color: #3572A5; --delay: 1.46s;"></span>
-          <span class="progress-item" style="--final-width: 4.170951410847777%; --color: #41b883; --delay: 1.67s;"></span>
-          <span class="progress-item" style="--final-width: 2.6622452345499097%; --color: #e34c26; --delay: 1.88s;"></span>
-          <span class="progress-item" style="--final-width: 1.7234936609022815%; --color: #663399; --delay: 2.08s;"></span>
-          <span class="progress-item" style="--final-width: 1.1605196419261248%; --color: #c6538c; --delay: 2.28s;"></span>
-          <span class="progress-item" style="--final-width: 1.0638466972665834%; --color: #7355dd; --delay: 2.49s;"></span>
-          <span class="progress-item" style="--final-width: 0.8839046776690113%; --color: #701516; --delay: 2.69s;"></span>
-          <span class="progress-item" style="--final-width: 0.5967163794024023%; --color: #89e051; --delay: 2.90s;"></span>
+          <span class="progress-item" style="--final-width: 61.51176138796994%; --color: #3178c6; --delay: 0.85s;"></span>
+          <span class="progress-item" style="--final-width: 13.210189259894376%; --color: #f1e05a; --delay: 1.05s;"></span>
+          <span class="progress-item" style="--final-width: 8.81852474718383%; --color: #3572A5; --delay: 1.26s;"></span>
+          <span class="progress-item" style="--final-width: 3.146398293972246%; --color: #663399; --delay: 1.46s;"></span>
+          <span class="progress-item" style="--final-width: 2.386205356207639%; --color: #c6538c; --delay: 1.67s;"></span>
+          <span class="progress-item" style="--final-width: 2.1874310399331653%; --color: #7355dd; --delay: 1.88s;"></span>
+          <span class="progress-item" style="--final-width: 1.8754893654421643%; --color: #e34c26; --delay: 2.08s;"></span>
+          <span class="progress-item" style="--final-width: 1.8174428075428%; --color: #701516; --delay: 2.28s;"></span>
+          <span class="progress-item" style="--final-width: 1.0094336190101316%; --color: #724b3b; --delay: 2.49s;"></span>
+          <span class="progress-item" style="--final-width: 0.9402865084536675%; --color: #89e051; --delay: 2.69s;"></span>
+          <span class="progress-item" style="--final-width: 0.6860842463823381%; --color: #ff3e00; --delay: 2.90s;"></span>
           </span>
           </div>
           <ul>
@@ -197,87 +197,87 @@ div.ellipsis {
                   <path fill-rule="evenodd" d="M8 4a4 4 0 100 8 4 4 0 000-8z"></path>
                 </svg>
                 <span class="lang">TypeScript</span>
-                <span class="percent">61.05%</span>
+                <span class="percent">61.51%</span>
               </li>
               <li style="--li-delay: 1.05s;">
-                <svg xmlns="http://www.w3.org/2000/svg" class="octicon" style="fill:#DA5B0B;"
-                  viewBox="0 0 16 16" version="1.1" width="16" height="16">
-                  <path fill-rule="evenodd" d="M8 4a4 4 0 100 8 4 4 0 000-8z"></path>
-                </svg>
-                <span class="lang">Jupyter Notebook</span>
-                <span class="percent">11.93%</span>
-              </li>
-              <li style="--li-delay: 1.26s;">
                 <svg xmlns="http://www.w3.org/2000/svg" class="octicon" style="fill:#f1e05a;"
                   viewBox="0 0 16 16" version="1.1" width="16" height="16">
                   <path fill-rule="evenodd" d="M8 4a4 4 0 100 8 4 4 0 000-8z"></path>
                 </svg>
                 <span class="lang">JavaScript</span>
-                <span class="percent">7.57%</span>
+                <span class="percent">13.21%</span>
               </li>
-              <li style="--li-delay: 1.46s;">
+              <li style="--li-delay: 1.26s;">
                 <svg xmlns="http://www.w3.org/2000/svg" class="octicon" style="fill:#3572A5;"
                   viewBox="0 0 16 16" version="1.1" width="16" height="16">
                   <path fill-rule="evenodd" d="M8 4a4 4 0 100 8 4 4 0 000-8z"></path>
                 </svg>
                 <span class="lang">Python</span>
-                <span class="percent">4.85%</span>
+                <span class="percent">8.82%</span>
               </li>
-              <li style="--li-delay: 1.67s;">
-                <svg xmlns="http://www.w3.org/2000/svg" class="octicon" style="fill:#41b883;"
-                  viewBox="0 0 16 16" version="1.1" width="16" height="16">
-                  <path fill-rule="evenodd" d="M8 4a4 4 0 100 8 4 4 0 000-8z"></path>
-                </svg>
-                <span class="lang">Vue</span>
-                <span class="percent">4.17%</span>
-              </li>
-              <li style="--li-delay: 1.88s;">
-                <svg xmlns="http://www.w3.org/2000/svg" class="octicon" style="fill:#e34c26;"
-                  viewBox="0 0 16 16" version="1.1" width="16" height="16">
-                  <path fill-rule="evenodd" d="M8 4a4 4 0 100 8 4 4 0 000-8z"></path>
-                </svg>
-                <span class="lang">HTML</span>
-                <span class="percent">2.66%</span>
-              </li>
-              <li style="--li-delay: 2.08s;">
+              <li style="--li-delay: 1.46s;">
                 <svg xmlns="http://www.w3.org/2000/svg" class="octicon" style="fill:#663399;"
                   viewBox="0 0 16 16" version="1.1" width="16" height="16">
                   <path fill-rule="evenodd" d="M8 4a4 4 0 100 8 4 4 0 000-8z"></path>
                 </svg>
                 <span class="lang">CSS</span>
-                <span class="percent">1.72%</span>
+                <span class="percent">3.15%</span>
               </li>
-              <li style="--li-delay: 2.28s;">
+              <li style="--li-delay: 1.67s;">
                 <svg xmlns="http://www.w3.org/2000/svg" class="octicon" style="fill:#c6538c;"
                   viewBox="0 0 16 16" version="1.1" width="16" height="16">
                   <path fill-rule="evenodd" d="M8 4a4 4 0 100 8 4 4 0 000-8z"></path>
                 </svg>
                 <span class="lang">SCSS</span>
-                <span class="percent">1.16%</span>
+                <span class="percent">2.39%</span>
               </li>
-              <li style="--li-delay: 2.49s;">
+              <li style="--li-delay: 1.88s;">
                 <svg xmlns="http://www.w3.org/2000/svg" class="octicon" style="fill:#7355dd;"
                   viewBox="0 0 16 16" version="1.1" width="16" height="16">
                   <path fill-rule="evenodd" d="M8 4a4 4 0 100 8 4 4 0 000-8z"></path>
                 </svg>
                 <span class="lang">C#</span>
-                <span class="percent">1.06%</span>
+                <span class="percent">2.19%</span>
               </li>
-              <li style="--li-delay: 2.69s;">
+              <li style="--li-delay: 2.08s;">
+                <svg xmlns="http://www.w3.org/2000/svg" class="octicon" style="fill:#e34c26;"
+                  viewBox="0 0 16 16" version="1.1" width="16" height="16">
+                  <path fill-rule="evenodd" d="M8 4a4 4 0 100 8 4 4 0 000-8z"></path>
+                </svg>
+                <span class="lang">HTML</span>
+                <span class="percent">1.88%</span>
+              </li>
+              <li style="--li-delay: 2.28s;">
                 <svg xmlns="http://www.w3.org/2000/svg" class="octicon" style="fill:#701516;"
                   viewBox="0 0 16 16" version="1.1" width="16" height="16">
                   <path fill-rule="evenodd" d="M8 4a4 4 0 100 8 4 4 0 000-8z"></path>
                 </svg>
                 <span class="lang">Ruby</span>
-                <span class="percent">0.88%</span>
+                <span class="percent">1.82%</span>
               </li>
-              <li style="--li-delay: 2.90s;">
+              <li style="--li-delay: 2.49s;">
+                <svg xmlns="http://www.w3.org/2000/svg" class="octicon" style="fill:#724b3b;"
+                  viewBox="0 0 16 16" version="1.1" width="16" height="16">
+                  <path fill-rule="evenodd" d="M8 4a4 4 0 100 8 4 4 0 000-8z"></path>
+                </svg>
+                <span class="lang">Mustache</span>
+                <span class="percent">1.01%</span>
+              </li>
+              <li style="--li-delay: 2.69s;">
                 <svg xmlns="http://www.w3.org/2000/svg" class="octicon" style="fill:#89e051;"
                   viewBox="0 0 16 16" version="1.1" width="16" height="16">
                   <path fill-rule="evenodd" d="M8 4a4 4 0 100 8 4 4 0 000-8z"></path>
                 </svg>
                 <span class="lang">Shell</span>
-                <span class="percent">0.60%</span>
+                <span class="percent">0.94%</span>
+              </li>
+              <li style="--li-delay: 2.90s;">
+                <svg xmlns="http://www.w3.org/2000/svg" class="octicon" style="fill:#ff3e00;"
+                  viewBox="0 0 16 16" version="1.1" width="16" height="16">
+                  <path fill-rule="evenodd" d="M8 4a4 4 0 100 8 4 4 0 000-8z"></path>
+                </svg>
+                <span class="lang">Svelte</span>
+                <span class="percent">0.69%</span>
               </li>
           </ul>
         </div>
