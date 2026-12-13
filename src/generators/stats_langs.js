@@ -48,11 +48,19 @@ async function fetchFromGitHub(query, variables = {}) {
   return data.data;
 }
 
-async function fetchTopLanguages() {
+async function fetchAllRepositories() {
   const query = `
-    query {
-      user(login: "${username}") {
-        repositories(first: 100, ownerAffiliations: OWNER) {
+    query($login: String!, $after: String) {
+      user(login: $login) {
+        repositories(
+          first: 100
+          after: $after
+          ownerAffiliations: [OWNER, ORGANIZATION_MEMBER, COLLABORATOR]
+        ) {
+          pageInfo {
+            hasNextPage
+            endCursor
+          }
           nodes {
             nameWithOwner
             languages(first: 10, orderBy: {field: SIZE, direction: DESC}) {
@@ -70,10 +78,23 @@ async function fetchTopLanguages() {
     }
   `;
 
-  const data = await fetchFromGitHub(query);
+  const repos = [];
+  let after = null;
+  do {
+    const data = await fetchFromGitHub(query, { login: username, after });
+    const page = data.user.repositories;
+    repos.push(...page.nodes);
+    after = page.pageInfo.hasNextPage ? page.pageInfo.endCursor : null;
+  } while (after);
+
+  return repos;
+}
+
+async function fetchTopLanguages() {
+  const repos = await fetchAllRepositories();
   const languages = {};
 
-  for (const repo of data.user.repositories.nodes) {
+  for (const repo of repos) {
     if (!repo.nameWithOwner) continue;
     const repoName = repo.nameWithOwner.toLowerCase();
     const shortName = repoName.split("/")[1];
