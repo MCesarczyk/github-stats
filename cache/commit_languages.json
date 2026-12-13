@@ -1,0 +1,92 @@
+{
+ "version": 1,
+ "commits": {
+  "FourPointSPZOO/keycloak-poc@45324784f891de4d524932302b766e4adea54c65": {
+   ".md": 8,
+   ".json": 1
+  },
+  "FourPointSPZOO/keycloak-poc@545550934fbf9a83df3a4e96e0c2717f16951090": {
+   ".md": 3,
+   ".html": 2
+  },
+  "FourPointSPZOO/keycloak-poc@5488f2f68bb77e8c2c1bf9153b9b26c78f4095fc": {
+   ".env": 2,
+   ".gitignore": 24,
+   "dockerfile": 18,
+   ".yml": 1
+  },
+  "FourPointSPZOO/keycloak-poc@5cc890a1379e87cff58ef00262f8f436276acc90": {
+   "dockerfile": 14,
+   ".md": 12
+  },
+  "FourPointSPZOO/keycloak-poc@73254f905115f883d94e0d15e6f894dd666bafe1": {
+   ".md": 3
+  },
+  "FourPointSPZOO/keycloak-poc@791effbde9b86c673188280f246f5b7f687cc042": {
+   ".json": 1
+  },
+  "FourPointSPZOO/keycloak-poc@7c54f80faef090b892d8c4523396afec841c1ea7": {},
+  "FourPointSPZOO/keycloak-poc@85ff5f40af22b233543ceab0a08808f937df0501": {
+   ".env": 4,
+   ".gitignore": 23,
+   ".md": 70,
+   ".json": 47,
+   ".html": 19,
+   "robots.txt": 3,
+   ".tsx": 190,
+   ".css": 57,
+   ".svg": 1,
+   ".ts": 28,
+   "tsconfig.json": 26,
+   "yarn.lock": 10171
+  },
+  "FourPointSPZOO/keycloak-poc@89818cf046e17b856d9c0b925efa35641e7cc8a3": {
+   ".json": 5
+  },
+  "FourPointSPZOO/keycloak-poc@9175cfef5867f93c98d6d405436c9e92340878f9": {
+   ".gitignore": 2,
+   ".json": 2
+  },
+  "FourPointSPZOO/keycloak-poc@a44d4a349dd604dac576d25040d65c38488e358e": {
+   ".md": 34,
+   ".json": 14
+  },
+  "FourPointSPZOO/keycloak-poc@a4e5d78639162a95ee95d6b1ec1bdd0381dcdaa1": {
+   ".html": 2
+  },
+  "FourPointSPZOO/keycloak-poc@b41d8eb74355ac201a1dbb3a383dfb22410466a1": {
+   ".md": 22
+  },
+  "FourPointSPZOO/keycloak-poc@cd45db716041925c02f2c548659a1ea86415fd22": {
+   ".html": 2
+  },
+  "FourPointSPZOO/keycloak-poc@d06122f5108a4b606d94f103caa531b57aa29e0d": {
+   ".md": 1
+  },
+  "FourPointSPZOO/keycloak-poc@d0ecb70f1c8e2e3d4cfc1eda8a4a70c516a69c55": {
+   ".md": 1
+  },
+  "FourPointSPZOO/keycloak-poc@eec59af3a9c45efd4c51d91df23364ac92dec3db": {
+   ".gitignore": 1,
+   "dockerfile": 5,
+   ".yml": 37,
+   ".ftl": 98,
+   ".css": 245,
+   ".properties": 4
+  },
+  "FourPointSPZOO/recruitment-frontend@1256eff17822bf48e0653f97b5e2b3860220ea93": {
+   ".md": 2
+  },
+  "FourPointSPZOO/recruitment-frontend@7826948dbc71fe692aadf8413093d2aed7fad276": {
+   ".gitignore": 24,
+   ".md": 53,
+   ".html": 13,
+   ".json": 44,
+   ".svg": 13,
+   ".tsx": 391,
+   ".ts": 132,
+   "tsconfig.json": 21,
+   "yarn.lock": 1180
+  }
+ }
+}
