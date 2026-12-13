@@ -27,7 +27,7 @@ Generate SVG cards with GitHub statistics (commits, stars, unique visitors, and 
 - **Generate informative SVGs:** Display stars, forks, contributions, lines changed, views, and other metrics.
 - **Hourly automatic updates:** Regenerate images automatically each hour if changes occur.
 - **Manual triggering anytime:** Launch the workflow manually through GitHub Actions whenever desired.
-- **Default setting includes all repositories:** By default, statistics include all your repositories, including forks.
+- **Default setting includes all repositories:** By default, statistics include all your repositories, including forks (the languages card leaves forks out unless `INCLUDE_FORKS` is set).
 - **Customizable exclusions:** Easily add exclusions for specific repositories or forked projects.
 - **Styling customization:** Change styles and colors of statistic cards according to preferences.
 - **Dark/Light theme support:** Visualize data in both light and dark modes within SVG outputs.
@@ -129,6 +129,10 @@ Generate SVG cards with GitHub statistics (commits, stars, unique visitors, and 
      - `all` (default) — your own repositories plus organization repositories and repositories you collaborate on.
      - `owner` — only repositories owned by you.
    - Save the variable and re-run the [workflow](../../actions/workflows/update-stats.yml).
+
+4. **Include forked repositories in languages**
+   - By default, forks are left out of the languages card, since their code is mostly the original project's.
+   - To count them, add a repository variable (same place as `REPOS_SCOPE`) named `INCLUDE_FORKS` with the value `true`.
 
 <br>
 

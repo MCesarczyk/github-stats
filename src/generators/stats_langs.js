@@ -33,6 +33,11 @@ if (!affiliations) {
   process.exit(1);
 }
 
+// INCLUDE_FORKS: "true" to count forked repositories. Off by default, because
+// a fork's languages are mostly the upstream project's code, not the user's.
+const includeForks =
+  (process.env.INCLUDE_FORKS || "").trim().toLowerCase() === "true";
+
 if (!token) {
   console.error(
     "Error: ACCESS_TOKEN is not defined in the environment variables."
@@ -81,6 +86,7 @@ async function fetchAllRepositories() {
           }
           nodes {
             nameWithOwner
+            isFork
             languages(first: 10, orderBy: {field: SIZE, direction: DESC}) {
               edges {
                 size
@@ -118,6 +124,7 @@ async function fetchTopLanguages() {
 
   for (const repo of repos) {
     if (!repo.nameWithOwner) continue;
+    if (repo.isFork && !includeForks) continue;
     const repoName = repo.nameWithOwner.toLowerCase();
     const shortName = repoName.split("/")[1];
 
